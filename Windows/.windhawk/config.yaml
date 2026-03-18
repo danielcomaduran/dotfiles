@@ -1,0 +1,15 @@
+theme: Fluent2Inspired
+disableNewStartMenuLayout: '1'
+styleConstants:
+  - ''
+controlStyles:
+  - target: StartDocked.SearchBoxToggleButton > Grid > ContentPresenter > TextBlock#PlaceholderText
+    styles:
+      - Text=Hey, Dan!
+webContentStyles:
+  - target: ''
+    styles:
+      - ''
+webContentCustomJs: ''
+themeResourceVariables:
+  - ''
